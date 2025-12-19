@@ -1,0 +1,94 @@
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\appsettings.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.staticwebassets.runtime.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.staticwebassets.endpoints.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.exe
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.deps.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.runtimeconfig.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.dll
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.pdb
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.RazorAssemblyInfo.cache
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.RazorAssemblyInfo.cs
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\scopedcss\bundle\MVSApplicationBusiness.styles.css
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.dll
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\refint\MVSApplicationBusiness.dll
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.pdb
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\Codeacademy\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\ref\MVSApplicationBusiness.dll
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\appsettings.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.staticwebassets.endpoints.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.staticwebassets.runtime.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.exe
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.deps.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.runtimeconfig.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.dll
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.pdb
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.RazorAssemblyInfo.cache
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.RazorAssemblyInfo.cs
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.sourcelink.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\scopedcss\bundle\MVSApplicationBusiness.styles.css
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.dll
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\refint\MVSApplicationBusiness.dll
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.pdb
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\Codeacademy\Backend\MVS Business Project\MVSApplicationBusiness\MVSApplicationBusiness\obj\Debug\net8.0\ref\MVSApplicationBusiness.dll
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\bin\Debug\net8.0\appsettings.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.staticwebassets.runtime.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.staticwebassets.endpoints.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.exe
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.deps.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.runtimeconfig.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.dll
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\bin\Debug\net8.0\MVSApplicationBusiness.pdb
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.AssemblyInfoInputs.cache
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.AssemblyInfo.cs
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.csproj.CoreCompileInputs.cache
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.RazorAssemblyInfo.cache
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.RazorAssemblyInfo.cs
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\scopedcss\bundle\MVSApplicationBusiness.styles.css
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.dll
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\refint\MVSApplicationBusiness.dll
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.pdb
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\MVSApplicationBusiness.genruntimeconfig.cache
+C:\Users\nabdu\Desktop\MVCApplicationBusiness\MVCApplicationBusiness-main\MVSApplicationBusiness\obj\Debug\net8.0\ref\MVSApplicationBusiness.dll
